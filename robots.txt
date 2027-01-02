@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://leeyun0225.github.io/godong-templates/sitemap.xml
